@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="271.6995"
+            width="273.4665"
             height="8"
             fill="#f1e05a"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="271.6995"
+            x="273.4665"
             y="0"
-            width="50.1735"
+            width="50.54549999999999"
             height="8"
             fill="#3178c6"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="321.873"
+            x="324.012"
             y="0"
-            width="45.52349999999999"
+            width="45.849"
             height="8"
             fill="#555555"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="367.3965"
+            x="369.861"
             y="0"
-            width="45.52349999999999"
+            width="45.756"
             height="8"
             fill="#663399"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="412.92"
+            x="415.61699999999996"
             y="0"
-            width="26.7375"
+            width="26.877000000000002"
             height="8"
             fill="#292929"
           />
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="439.6575"
+            x="442.49399999999997"
             y="0"
-            width="23.622"
+            width="23.808000000000003"
             height="8"
             fill="#7355dd"
           />
@@ -204,7 +204,7 @@
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 147 hrs 51 mins
+        TypeScript - 148 hrs 5 mins
       </text>
     </g>
   
