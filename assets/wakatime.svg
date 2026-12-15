@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="272.49"
+            width="271.9785"
             height="8"
             fill="#f1e05a"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="272.49"
+            x="271.9785"
             y="0"
-            width="50.685"
+            width="50.54549999999999"
             height="8"
             fill="#3178c6"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="323.175"
+            x="322.524"
             y="0"
-            width="45.663000000000004"
+            width="45.52349999999999"
             height="8"
             fill="#663399"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="368.838"
+            x="368.0475"
             y="0"
-            width="45.57"
+            width="45.52349999999999"
             height="8"
             fill="#555555"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="414.408"
+            x="413.571"
             y="0"
-            width="26.97"
+            width="26.9235"
             height="8"
             fill="#292929"
           />
@@ -186,11 +186,11 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="441.37800000000004"
+            x="440.4945"
             y="0"
-            width="23.715"
+            width="24.459"
             height="8"
-            fill="#7355dd"
+            fill="#858585"
           />
         
       
@@ -230,9 +230,9 @@
     </g>
   
     <g transform="translate(230, 75)">
-      <circle cx="5" cy="6" r="5" fill="#7355dd" />
+      <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C# - 69 hrs 39 mins
+        Other - 72 hrs 9 mins
       </text>
     </g>
   
