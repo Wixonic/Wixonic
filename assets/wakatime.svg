@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="271.2345"
+            width="270.909"
             height="8"
             fill="#f1e05a"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="271.2345"
+            x="270.909"
             y="0"
-            width="50.406000000000006"
+            width="50.313"
             height="8"
             fill="#3178c6"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="321.64050000000003"
+            x="321.222"
             y="0"
-            width="45.7095"
+            width="45.663000000000004"
             height="8"
             fill="#555555"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="367.35"
+            x="366.885"
             y="0"
-            width="45.477"
+            width="45.4305"
             height="8"
             fill="#663399"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="412.827"
+            x="412.3155"
             y="0"
-            width="26.877000000000002"
+            width="26.830499999999997"
             height="8"
             fill="#292929"
           />
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="439.704"
+            x="439.14599999999996"
             y="0"
-            width="24.645"
+            width="25.296000000000003"
             height="8"
             fill="#858585"
           />
@@ -232,7 +232,7 @@
     <g transform="translate(230, 75)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 72 hrs 52 mins
+        Other - 74 hrs 53 mins
       </text>
     </g>
   
