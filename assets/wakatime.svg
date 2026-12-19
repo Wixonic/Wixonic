@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="270.909"
+            width="270.58349999999996"
             height="8"
             fill="#f1e05a"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="270.909"
+            x="270.58349999999996"
             y="0"
-            width="50.313"
+            width="50.26650000000001"
             height="8"
             fill="#3178c6"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="321.222"
+            x="320.84999999999997"
             y="0"
-            width="45.663000000000004"
+            width="45.57"
             height="8"
             fill="#555555"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="366.885"
+            x="366.41999999999996"
             y="0"
-            width="45.4305"
+            width="45.3375"
             height="8"
             fill="#663399"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="412.3155"
+            x="411.75749999999994"
             y="0"
-            width="26.830499999999997"
+            width="26.7375"
             height="8"
             fill="#292929"
           />
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="439.14599999999996"
+            x="438.49499999999995"
             y="0"
-            width="25.296000000000003"
+            width="25.667999999999996"
             height="8"
             fill="#858585"
           />
@@ -232,7 +232,7 @@
     <g transform="translate(230, 75)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 74 hrs 53 mins
+        Other - 76 hrs 8 mins
       </text>
     </g>
   
