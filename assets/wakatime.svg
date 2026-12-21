@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="270.3975"
+            width="270.11850000000004"
             height="8"
             fill="#f1e05a"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="270.3975"
+            x="270.11850000000004"
             y="0"
-            width="50.26650000000001"
+            width="50.498999999999995"
             height="8"
             fill="#3178c6"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="320.664"
+            x="320.61750000000006"
             y="0"
-            width="45.57"
+            width="45.477"
             height="8"
             fill="#555555"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="366.234"
+            x="366.09450000000004"
             y="0"
-            width="45.3375"
+            width="45.291000000000004"
             height="8"
             fill="#663399"
           />
@@ -176,7 +176,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="411.57149999999996"
+            x="411.38550000000004"
             y="0"
             width="26.7375"
             height="8"
@@ -186,9 +186,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="438.30899999999997"
+            x="438.12300000000005"
             y="0"
-            width="25.7145"
+            width="25.9005"
             height="8"
             fill="#858585"
           />
@@ -197,14 +197,14 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript - 802 hrs 22 mins
+        JavaScript - 803 hrs
       </text>
     </g>
   
     <g transform="translate(230, 25)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 149 hrs 3 mins
+        TypeScript - 150 hrs 14 mins
       </text>
     </g>
   
@@ -218,21 +218,21 @@
     <g transform="translate(230, 50)">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS - 134 hrs 30 mins
+        CSS - 134 hrs 35 mins
       </text>
     </g>
   
     <g transform="translate(25, 75)">
       <circle cx="5" cy="6" r="5" fill="#292929" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JSON - 79 hrs 24 mins
+        JSON - 79 hrs 27 mins
       </text>
     </g>
   
     <g transform="translate(230, 75)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 76 hrs 21 mins
+        Other - 77 hrs 3 mins
       </text>
     </g>
   
